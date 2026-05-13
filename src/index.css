@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+
+  --color-primary: #0055c9;
+  --color-primary-hover: #00419e;
+  --color-secondary: #fb7800;
+  --color-secondary-dark: #994700;
+  --color-surface: #faf8ff;
+  --color-text-main: #191b24;
+  --color-text-muted: #424655;
+  --color-outline: #c2c6d8;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-text-main font-sans antialiased;
+  }
+}
+
+.glass-nav {
+  @apply backdrop-blur-xl bg-white/80 border-b border-black/5 sticky top-0 z-50;
+}
+
+.section-padding {
+  @apply py-20 md:py-32;
+}
+
+.bento-card {
+  @apply rounded-[2rem] p-8 transition-all duration-300;
+}
